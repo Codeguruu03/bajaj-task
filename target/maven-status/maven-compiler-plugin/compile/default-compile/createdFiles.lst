@@ -1,0 +1,5 @@
+com\bfhl\webhook\dto\WebhookResponse.class
+com\bfhl\webhook\runner\WebhookStartupRunner.class
+com\bfhl\webhook\dto\SolutionRequest.class
+com\bfhl\webhook\WebhookChallengeApplication.class
+com\bfhl\webhook\dto\WebhookRequest.class
